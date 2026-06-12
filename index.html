@@ -1,0 +1,515 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="pt-BR"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Érika Lima | Nutrição de Luxo</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,wght@0,400..900;1,400..900&amp;family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-primary-container": "#5c3939",
+                        "on-surface": "#1a1c1c",
+                        "on-surface-variant": "#504444",
+                        "surface-variant": "#e2e2e2",
+                        "surface-dim": "#dadada",
+                        "surface-container-low": "#f3f3f4",
+                        "surface-container-lowest": "#ffffff",
+                        "on-secondary-fixed-variant": "#4c4545",
+                        "primary": "#7c5454",
+                        "surface-container": "#eeeeee",
+                        "error-container": "#ffdad6",
+                        "tertiary": "#635d5a",
+                        "on-tertiary-container": "#46423e",
+                        "tertiary-fixed-dim": "#cdc5c0",
+                        "on-primary-fixed": "#2f1314",
+                        "primary-container": "#d4a3a3",
+                        "secondary-fixed-dim": "#cec4c4",
+                        "on-primary-fixed-variant": "#613d3d",
+                        "surface-bright": "#f9f9f9",
+                        "surface-container-high": "#e8e8e8",
+                        "surface-tint": "#7c5454",
+                        "primary-fixed-dim": "#edbaba",
+                        "on-secondary": "#ffffff",
+                        "inverse-on-surface": "#f0f1f1",
+                        "surface-container-highest": "#e2e2e2",
+                        "on-secondary-container": "#6a6363",
+                        "on-tertiary-fixed-variant": "#4b4642",
+                        "background": "#f9f9f9",
+                        "secondary-fixed": "#ebe0e0",
+                        "tertiary-container": "#b5aea9",
+                        "on-tertiary-fixed": "#1e1b18",
+                        "on-error-container": "#93000a",
+                        "secondary-container": "#ebe0e0",
+                        "secondary": "#645d5d",
+                        "on-error": "#ffffff",
+                        "on-secondary-fixed": "#1f1a1b",
+                        "inverse-surface": "#2f3131",
+                        "primary-fixed": "#ffdad9",
+                        "on-background": "#1a1c1c",
+                        "on-tertiary": "#ffffff",
+                        "inverse-primary": "#edbaba",
+                        "surface": "#f9f9f9",
+                        "outline-variant": "#d4c2c2",
+                        "outline": "#827473",
+                        "error": "#ba1a1a",
+                        "on-primary": "#ffffff",
+                        "tertiary-fixed": "#e9e1dc"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "margin-desktop": "64px",
+                        "container-max": "1280px",
+                        "section-gap-desktop": "120px",
+                        "margin-mobile": "20px",
+                        "section-gap-mobile": "64px",
+                        "gutter": "24px"
+                    },
+                    "fontFamily": {
+                        "headline-md": ["Bodoni Moda"],
+                        "body-lg": ["Plus Jakarta Sans"],
+                        "headline-lg": ["Bodoni Moda"],
+                        "display-lg": ["Bodoni Moda"],
+                        "headline-lg-mobile": ["Bodoni Moda"],
+                        "body-md": ["Plus Jakarta Sans"],
+                        "label-caps": ["Plus Jakarta Sans"]
+                    },
+                    "fontSize": {
+                        "headline-md": ["32px", {"lineHeight": "40px", "fontWeight": "400"}],
+                        "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                        "headline-lg": ["48px", {"lineHeight": "56px", "fontWeight": "500"}],
+                        "display-lg": ["72px", {"lineHeight": "80px", "letterSpacing": "-0.02em", "fontWeight": "600"}],
+                        "headline-lg-mobile": ["32px", {"lineHeight": "40px", "fontWeight": "500"}],
+                        "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                        "label-caps": ["12px", {"lineHeight": "16px", "letterSpacing": "0.1em", "fontWeight": "600"}]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .reveal { opacity: 0; transform: translateY(30px); transition: all 0.8s ease-out; }
+        .reveal.active { opacity: 1; transform: translateY(0); }
+        .glass { background: rgba(255, 255, 255, 0.7); backdrop-filter: blur(12px); border: 1px solid rgba(255, 255, 255, 0.3); }
+        .soft-shadow { box-shadow: 0px 20px 40px rgba(124, 84, 84, 0.1); }
+        .material-symbols-outlined { font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24; }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-surface font-body-md selection:bg-primary-container selection:text-on-primary-container">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 bg-surface/70 backdrop-blur-xl border-b border-white/30 shadow-sm">
+<div class="flex items-center justify-between px-margin-mobile md:px-margin-desktop py-4 max-w-container-max mx-auto">
+<div class="flex items-center gap-4">
+<button class="md:hidden text-primary active:scale-95 transition-transform" id="menu-toggle">
+<span class="material-symbols-outlined">menu</span>
+</button>
+<h1 class="font-headline-md text-headline-md text-primary tracking-tight">Érika Lima</h1>
+</div>
+<nav class="hidden md:flex items-center gap-8">
+<a class="text-primary font-bold border-b-2 border-primary transition-colors duration-300" href="#inicio">Início</a>
+<a class="text-on-surface-variant font-body-md hover:text-primary transition-colors duration-300" href="#servicos">Serviços</a>
+<a class="text-on-surface-variant font-body-md hover:text-primary transition-colors duration-300" href="#diferenciais">Diferenciais</a>
+<a class="text-on-surface-variant font-body-md hover:text-primary transition-colors duration-300" href="#depoimentos">Depoimentos</a>
+<a class="text-on-surface-variant font-body-md hover:text-primary transition-colors duration-300" href="#faq">FAQ</a>
+</nav>
+<a class="bg-primary text-on-primary px-6 py-2.5 rounded-full font-label-caps uppercase tracking-wider hover:opacity-90 active:scale-95 transition-all shadow-md" href="https://wa.me/5500000000000">Agendar Agora</a>
+</div>
+</header>
+<!-- Mobile Drawer -->
+<div class="fixed inset-0 bg-black/20 backdrop-blur-sm z-[60] hidden transition-opacity" id="drawer-overlay"></div>
+<aside class="fixed top-0 left-0 h-full w-80 bg-surface z-[70] -translate-x-full transition-transform duration-300 ease-in-out flex flex-col p-4 gap-2" id="mobile-drawer">
+<div class="flex items-center justify-between mb-8 px-4">
+<span class="font-headline-md text-headline-md text-primary">Menu</span>
+<button class="text-on-surface-variant" id="menu-close">
+<span class="material-symbols-outlined">close</span>
+</button>
+</div>
+<a class="bg-primary-container text-on-primary-container rounded-full mx-2 px-4 py-3 font-body-lg flex items-center gap-3" href="#inicio">
+<span class="material-symbols-outlined">home</span> Início
+        </a>
+<a class="text-on-surface-variant hover:bg-surface-variant/50 rounded-full mx-2 px-4 py-3 font-body-lg flex items-center gap-3" href="#servicos">
+<span class="material-symbols-outlined">restaurant_menu</span> Serviços
+        </a>
+<a class="text-on-surface-variant hover:bg-surface-variant/50 rounded-full mx-2 px-4 py-3 font-body-lg flex items-center gap-3" href="#diferenciais">
+<span class="material-symbols-outlined">star</span> Diferenciais
+        </a>
+<a class="text-on-surface-variant hover:bg-surface-variant/50 rounded-full mx-2 px-4 py-3 font-body-lg flex items-center gap-3" href="#depoimentos">
+<span class="material-symbols-outlined">chat_bubble</span> Depoimentos
+        </a>
+<a class="text-on-surface-variant hover:bg-surface-variant/50 rounded-full mx-2 px-4 py-3 font-body-lg flex items-center gap-3" href="#faq">
+<span class="material-symbols-outlined">quiz</span> FAQ
+        </a>
+</aside>
+<main class="pt-24">
+<!-- Hero Section -->
+<section class="relative px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto py-12 md:py-24 grid md:grid-cols-2 items-center gap-12 overflow-hidden" id="inicio">
+<div class="reveal">
+<span class="text-primary font-label-caps uppercase tracking-[0.2em] mb-4 block">Nutrição Clínica &amp; Performance</span>
+<h2 class="font-display-lg text-headline-lg-mobile md:text-display-lg text-on-surface mb-6 leading-tight">
+                    Redescubra o prazer de <span class="text-primary">comer bem</span> e viver com luxo.
+                </h2>
+<p class="text-body-lg text-on-surface-variant mb-10 max-w-lg">
+                    Transforme sua saúde com um acompanhamento personalizado que une ciência, sofisticação e resultados duradouros para seu estilo de vida premium.
+                </p>
+<div class="flex flex-col sm:flex-row gap-4">
+<a class="h-14 flex items-center justify-center bg-primary text-on-primary px-8 rounded-full font-label-caps uppercase tracking-widest hover:translate-y-[-2px] transition-all shadow-lg" href="https://wa.me/5500000000000">Agendar Consulta</a>
+<a class="h-14 flex items-center justify-center border border-primary text-primary px-8 rounded-full font-label-caps uppercase tracking-widest hover:bg-primary/5 transition-all" href="#servicos">Ver Serviços</a>
+</div>
+</div>
+<div class="relative reveal delay-200">
+<div class="aspect-[4/5] rounded-[2rem] overflow-hidden soft-shadow">
+<img alt="Nutrição de Luxo" class="w-full h-full object-cover" data-alt="A high-end, professionally styled photograph of a healthy, vibrant salad bowl with fresh greens, quinoa, and colorful vegetables, placed on a white marble surface. The lighting is soft and natural, emphasizing textures and fresh colors. The overall aesthetic is clean, minimalist, and luxurious, matching a premium nutrition brand's visual identity. Soft rose-colored accents are subtly visible in the background props like a linen napkin." src="https://lh3.googleusercontent.com/aida-public/AB6AXuA2Eb4DywLcnyyO4dRLE3r6NNqpJNn7ejrMkf6VZ0k07rW5JSY1E_Lhr8Ib27UFepPljTO8TjPsePNv9l_Jwha19l89VexXAjSy0DNUNxHjemZcHCXwD9lCCYlMEOK4tPL_7xzj4ULnAXpxYQn_dBJ_b6eJtpSX3pJQGERpLvajICpTY8RTlbHri3eiV1XQd1p6KkgtK-Oco6lNwopojlislPsjtgQiIp-S2EAOi2tA1A9n8pLxSHAMZEVPMfUy_kicua0AXmOHxQE"/>
+</div>
+<div class="absolute -bottom-6 -left-6 glass p-6 rounded-2xl hidden md:block max-w-[240px]">
+<div class="flex items-center gap-3 mb-2">
+<span class="material-symbols-outlined text-primary" style="font-variation-settings: 'FILL' 1;">verified</span>
+<span class="font-bold text-on-surface text-sm">Método Exclusivo</span>
+</div>
+<p class="text-xs text-on-surface-variant">Protocolos baseados em exames laboratoriais e bioimpedância de alta precisão.</p>
+</div>
+</div>
+</section>
+<!-- Section Dor -->
+<section class="bg-surface-container-low py-section-gap-mobile md:py-section-gap-desktop">
+<div class="px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto">
+<div class="text-center mb-16 reveal">
+<h3 class="font-headline-lg text-headline-lg-mobile md:text-headline-lg mb-4">Você se sente cansada de...</h3>
+<p class="text-on-surface-variant max-w-2xl mx-auto">Muitas vezes o caminho para a saúde parece um labirinto sem saída. Deixe o cansaço para trás.</p>
+</div>
+<div class="grid md:grid-cols-3 gap-8">
+<div class="reveal delay-100 p-8 rounded-3xl bg-white soft-shadow border border-white/50 flex flex-col gap-4">
+<span class="material-symbols-outlined text-4xl text-primary-container">block</span>
+<h4 class="font-headline-md text-2xl text-on-surface">Dietas Restritivas</h4>
+<p class="text-on-surface-variant">Onde você se priva de tudo o que gosta e acaba desistindo no primeiro obstáculo.</p>
+</div>
+<div class="reveal delay-200 p-8 rounded-3xl bg-white soft-shadow border border-white/50 flex flex-col gap-4">
+<span class="material-symbols-outlined text-4xl text-primary-container">trending_down</span>
+<h4 class="font-headline-md text-2xl text-on-surface">Efeito Sanfona</h4>
+<p class="text-on-surface-variant">A frustração de emagrecer e recuperar o peso logo em seguida por falta de sustentabilidade.</p>
+</div>
+<div class="reveal delay-300 p-8 rounded-3xl bg-white soft-shadow border border-white/50 flex flex-col gap-4">
+<span class="material-symbols-outlined text-4xl text-primary-container">battery_very_low</span>
+<h4 class="font-headline-md text-2xl text-on-surface">Falta de Energia</h4>
+<p class="text-on-surface-variant">Viver o dia a dia arrastada, sem disposição para o trabalho, família ou treinos.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Serviços Grid -->
+<section class="py-section-gap-mobile md:py-section-gap-desktop px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto" id="servicos">
+<div class="flex flex-col md:flex-row justify-between items-end gap-6 mb-16 reveal">
+<div class="max-w-xl">
+<span class="text-primary font-label-caps uppercase tracking-[0.2em] mb-4 block">Especialidades</span>
+<h3 class="font-headline-lg text-headline-lg-mobile md:text-headline-lg">Soluções Completas para sua Evolução</h3>
+</div>
+<p class="text-on-surface-variant md:w-1/3">Tratamentos personalizados com foco em longevidade e bem-estar total.</p>
+</div>
+<div class="grid md:grid-cols-3 gap-6">
+<!-- Emagrecimento -->
+<div class="group relative overflow-hidden rounded-3xl aspect-[4/5] reveal">
+<img alt="Emagrecimento Saudável" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="A cinematic, warm-toned photograph of a healthy, beautifully plated salmon dish with roasted asparagus and lemon slices. The setting is a sophisticated kitchen with natural light. The mood is aspirational and healthy, conveying the elegance of a professional nutritional plan. The color palette is dominated by soft earthy tones and pristine whites." src="https://lh3.googleusercontent.com/aida-public/AB6AXuB71KDtJUSqZlsMa4YdVEk-nfHtG6LcZ-4LOx-Z5bAshUYHO_sLBegReNHTtDjZVeKgGz5uBfCKaZ5HqjcGXuQiAxGtHGATurClTNTOjIhScg0mPupf0SYkD-DqTypN5wZy7RvsjRaRRlnKuKVlO8NmA4Wc_Zu-PzDi0Ub1qnA3QHvxsy98XQuHghv1G4JUXGzRJsFtYDXcsqUEhln_PNTsBLx0d-A3zl7106pfF08Zs7uwIKUy7O1HkSrRfyUXrK9YJ6OsLRTEtD0"/>
+<div class="absolute inset-0 bg-gradient-to-t from-primary/80 via-transparent to-transparent"></div>
+<div class="absolute bottom-0 left-0 p-8 w-full">
+<span class="material-symbols-outlined text-white mb-4 text-4xl">monitor_weight</span>
+<h4 class="text-white font-headline-md text-2xl mb-2">Emagrecimento</h4>
+<p class="text-white/80 text-sm opacity-0 group-hover:opacity-100 transition-opacity duration-300">Perca peso sem terrorismo nutricional, preservando sua massa magra e saúde.</p>
+</div>
+</div>
+<!-- Hipertrofia -->
+<div class="group relative overflow-hidden rounded-3xl aspect-[4/5] reveal delay-100">
+<img alt="Performance e Hipertrofia" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="A high-quality lifestyle shot of a professional woman in elegant activewear preparing a high-protein shake in a modern, light-filled kitchen. The atmosphere is serene and focused. The colors are soft, focusing on neutral whites and warm wood tones, with a premium, high-end feel that avoids the grit of typical gym photos." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAgxhg0qudeNt-7Sp2Qnj0b2o6gt5SfiIrYT5PxLn7uVUO0H0TzUeMYHkNNgZlW9lI7n5K4ioNsB7ol_rY78P1ttwZAxIi7nxXSQAas_yebZ7UrzS6zWuQxdWZHsWUN21vm0LT4jE5Saihe8ZEQ_BPme0Ab-2UQlI6HP4DzyuyCb_1nqjZa8zj4h-ti-wf2Xd30RC1Fc3_Zd55gDIYdqoTWymxuYJYRR7Dnu0w5LlbFh7Aiod3Ynseq2rO2CyRmcZRqNqqs2_ramuc"/>
+<div class="absolute inset-0 bg-gradient-to-t from-primary/80 via-transparent to-transparent"></div>
+<div class="absolute bottom-0 left-0 p-8 w-full">
+<span class="material-symbols-outlined text-white mb-4 text-4xl">fitness_center</span>
+<h4 class="text-white font-headline-md text-2xl mb-2">Hipertrofia</h4>
+<p class="text-white/80 text-sm opacity-0 group-hover:opacity-100 transition-opacity duration-300">Ganho de massa muscular otimizado através de estratégias nutricionais avançadas.</p>
+</div>
+</div>
+<!-- Clínica -->
+<div class="group relative overflow-hidden rounded-3xl aspect-[4/5] reveal delay-200">
+<img alt="Nutrição Clínica" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="A macro shot of vibrant, fresh green vegetables like kale and avocado on a clean, bright ceramic plate. The lighting is bright and airy, giving a clinical yet sophisticated look to health food. The composition is artistic, focusing on the freshness and purity of ingredients in a luxury wellness context." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCfmNcjR7kkHN5P5jp5LPWl0yI26TIb1c9DjR1ZMabazaKCzOnHj15h_6jcl6P9uHuIK0PxbRl5aSVuDTx_QCENR4O0rX35G78uPmGo5JKFSfxd7DbKlUn1yzSDI0kEGYF-njHI0XKYcbwh-CixwjhoNOT0JX9ihMmhyvXkqWmpr-Uemk1fTPfEwCVbXzcLsRncWCybyqqwH_Hb8gVo9SrVJqcZHuke2Qcf3GbvfZG1K9bT3-Mvo4VEPZPlmQD958DmgTlqvGQrDiU"/>
+<div class="absolute inset-0 bg-gradient-to-t from-primary/80 via-transparent to-transparent"></div>
+<div class="absolute bottom-0 left-0 p-8 w-full">
+<span class="material-symbols-outlined text-white mb-4 text-4xl">medication</span>
+<h4 class="text-white font-headline-md text-2xl mb-2">Nutrição Clínica</h4>
+<p class="text-white/80 text-sm opacity-0 group-hover:opacity-100 transition-opacity duration-300">Controle de patologias, saúde intestinal e equilíbrio hormonal através da comida.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Diferenciais -->
+<section class="bg-white py-section-gap-mobile md:py-section-gap-desktop" id="diferenciais">
+<div class="px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto grid md:grid-cols-2 gap-16 items-center">
+<div class="order-2 md:order-1 reveal">
+<span class="text-primary font-label-caps uppercase tracking-[0.2em] mb-4 block">Por que escolher Érika?</span>
+<h3 class="font-headline-lg text-headline-lg-mobile md:text-headline-lg mb-8">A excelência em cada detalhe do seu plano.</h3>
+<ul class="space-y-6">
+<li class="flex gap-4">
+<div class="w-12 h-12 rounded-full bg-primary-container/20 flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-primary">analytics</span>
+</div>
+<div>
+<h5 class="font-bold text-lg text-on-surface">Bioimpedância Tetrapolar</h5>
+<p class="text-on-surface-variant">Acompanhamento preciso da sua composição corporal em todas as consultas.</p>
+</div>
+</li>
+<li class="flex gap-4">
+<div class="w-12 h-12 rounded-full bg-primary-container/20 flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-primary">smartphone</span>
+</div>
+<div>
+<h5 class="font-bold text-lg text-on-surface">Aplicativo Exclusivo</h5>
+<p class="text-on-surface-variant">Sua dieta, lista de compras e chat direto no seu bolso, 24 horas por dia.</p>
+</div>
+</li>
+<li class="flex gap-4">
+<div class="w-12 h-12 rounded-full bg-primary-container/20 flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-primary">auto_awesome</span>
+</div>
+<div>
+<h5 class="font-bold text-lg text-on-surface">Receitas Gourmet Saudáveis</h5>
+<p class="text-on-surface-variant">Comer bem sem abrir mão do sabor com nosso ebook de luxo exclusivo.</p>
+</div>
+</li>
+</ul>
+</div>
+<div class="order-1 md:order-2 reveal delay-200">
+<div class="relative">
+<div class="absolute -inset-4 border border-primary-container rounded-[3rem] -z-10 translate-x-4 translate-y-4"></div>
+<img alt="Atendimento Personalizado" class="rounded-[2.5rem] soft-shadow w-full aspect-square object-cover" data-alt="A portrait of a professional female nutritionist in a minimalist, high-end office. She is smiling confidently at the camera, wearing a professional white lab coat over elegant attire. The background is a blurred, bright clinical setting with warm wood accents and green plants. The lighting is high-key and flattering, conveying authority, warmth, and luxury." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDc4a0vSbFu9Y_zNJWVaMahDrsV_cVsiSBR1N18vsoQAn-aBRSL4hIcoGJnqzlUrCGmX9o2xTHvK5PRnlch2Al55ccU_nhe0PdVkvQ4isR8CdaSMHjGAPqF8pfqQSRbzh0T4g_UqEhnC4oY7jhfNvkLyl2f7zEahaqlsnpSg67SGbpizPeb93uvoGhNglRylYvyhVT4LZ61cY-wpThp59xDN17cevw8aNbVMqTDHyh8Q29ZsMmFxeH1TJ6uHk3V_2YjQtf40DfIInU"/>
+</div>
+</div>
+</div>
+</section>
+<!-- Depoimentos -->
+<section class="py-section-gap-mobile md:py-section-gap-desktop bg-surface-container-low" id="depoimentos">
+<div class="px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto">
+<div class="text-center mb-16 reveal">
+<h3 class="font-headline-lg text-headline-lg-mobile md:text-headline-lg mb-4">Vidas Transformadas</h3>
+<p class="text-on-surface-variant">O que nossos clientes dizem sobre a experiência Érika Lima.</p>
+</div>
+<div class="grid md:grid-cols-3 gap-8">
+<!-- Depo 1 -->
+<div class="reveal delay-100 glass p-8 rounded-3xl relative">
+<div class="flex gap-1 text-primary mb-4">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="italic text-on-surface mb-8">"Nunca imaginei que poderia emagrecer comendo pratos tão deliciosos. A Érika mudou minha relação com a comida e hoje tenho muito mais energia para os negócios."</p>
+<div class="flex items-center gap-4">
+<img alt="Avatar" class="w-14 h-14 rounded-full object-cover border-2 border-primary-container" data-alt="A professional headshot of a smiling woman in her 30s, looking confident and healthy. She is photographed in a high-key studio setting with a clean, soft background. The lighting is bright and warm, reflecting a healthy glow." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAl4R2oISyUf4O7zeFKaL7Rc8TDxKzjlHNqwuxSayc-MZJcWd4NEvVxTFYnF-Um8VBGm8iw1pFlG_SjlNuCKf8htyasJn5xWhbYFouH_fZ5O-RcaP1QZ4VqVJv1JhouWmieytbV4WiNkKugIot7rCysba4PevC1DzjVoDWWmri_P8aO22ARE9C28Io0hPy8tY-qYwhTlvvR7QZcLllnhtqAVeK_2jTp3nK4nWOhD13_c5ry9AcHs1mF9_0N3He1ExBoecPecUTcqSA"/>
+<div>
+<p class="font-bold text-on-surface">Mariana Vasconcelos</p>
+<p class="text-sm text-on-surface-variant">Empresária</p>
+</div>
+</div>
+</div>
+<!-- Depo 2 -->
+<div class="reveal delay-200 glass p-8 rounded-3xl relative md:-translate-y-4">
+<div class="flex gap-1 text-primary mb-4">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="italic text-on-surface mb-8">"O acompanhamento de performance foi o divisor de águas nos meus treinos. Minha recuperação muscular melhorou 100% com a estratégia de suplementação dela."</p>
+<div class="flex items-center gap-4">
+<img alt="Avatar" class="w-14 h-14 rounded-full object-cover border-2 border-primary-container" data-alt="A clean, professional portrait of a fit man in his late 20s, smiling warmly. The photograph is taken in an outdoor setting with soft sunlight and a blurred natural background. The aesthetic is clean, energetic, and healthy." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDXIquLnSjWsJoDkQbryTyhdSqo-3N_sHBqSL5J-Qz7ZL4fmJnbc9PBxv5ssNaYU6qASEyQo8FO7OCw0vaJefjL2b38zX3z6-tcibbRbaVzPr0UbMDgtbgU04h1PAe4W-3zO8GvoTOFkrxO2vl98L8-Pw8Ha-dxQ89Je15gJ1ZqoLbKLmEz4WZmNU0HpmuTpxwHxchYxAb8vk6ko53ViQ1rdrKjjU31GFy9slHvpAMrsWtUPFidYIzWUKZACHovLOguoBm3XF14B5c"/>
+<div>
+<p class="font-bold text-on-surface">Ricardo Andrade</p>
+<p class="text-sm text-on-surface-variant">Atleta Amador</p>
+</div>
+</div>
+</div>
+<!-- Depo 3 -->
+<div class="reveal delay-300 glass p-8 rounded-3xl relative">
+<div class="flex gap-1 text-primary mb-4">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="italic text-on-surface mb-8">"O plano para minha saúde intestinal foi cirúrgico. Acabaram as dores e o inchaço. Sinto-me leve e com a autoestima renovada como nunca antes."</p>
+<div class="flex items-center gap-4">
+<img alt="Avatar" class="w-14 h-14 rounded-full object-cover border-2 border-primary-container" data-alt="A close-up portrait of a radiant woman in her 40s with a natural, healthy look. She is in a bright, modern indoor environment with soft, high-key lighting. The overall mood is one of serenity and wellness achievement." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAWEG-LZSrScXK7PVheQDjEvikB5wz-rft0OJEOkdCF5_h2oAmPdb7KHhVBz-I1S4eot5C1szEXCRYD-bpujB_yTxhbbT-5yuDyqlgIatOCZMXz8EwxiQSjZYirUJCtU7R7FAZ-NdHD9M-ihFn8EM2BR2lfrHqJw1Be3aupzYn6Js93tE8XQ64-UmI7_9wlMIC5VVk9Bv_M3_OD01ifNvQGf6w1hOp1meBXh7GyVUTWwclEC-al8Wz0wELjvu3VLQK_CdX3Q7ICl5E"/>
+<div>
+<p class="font-bold text-on-surface">Juliana Mendes</p>
+<p class="text-sm text-on-surface-variant">Advogada</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- FAQ -->
+<section class="py-section-gap-mobile md:py-section-gap-desktop px-margin-mobile md:px-margin-desktop max-w-3xl mx-auto" id="faq">
+<div class="text-center mb-16 reveal">
+<h3 class="font-headline-lg text-headline-lg-mobile md:text-headline-lg mb-4">Perguntas Frequentes</h3>
+<p class="text-on-surface-variant">Tire suas principais dúvidas antes de começarmos.</p>
+</div>
+<div class="space-y-4">
+<div class="reveal accordion-item border-b border-outline-variant pb-4">
+<button class="w-full flex justify-between items-center py-4 text-left font-bold text-lg hover:text-primary transition-colors focus:outline-none">
+<span>Como funciona a primeira consulta?</span>
+<span class="material-symbols-outlined transition-transform duration-300">expand_more</span>
+</button>
+<div class="max-h-0 overflow-hidden transition-all duration-300 ease-in-out bg-surface-container-low/0 rounded-xl">
+<p class="p-4 text-on-surface-variant">A primeira consulta dura cerca de 1h30, onde realizamos uma anamnese completa, exame de bioimpedância e montamos as diretrizes iniciais do seu plano alimentar exclusivo.</p>
+</div>
+</div>
+<div class="reveal accordion-item border-b border-outline-variant pb-4">
+<button class="w-full flex justify-between items-center py-4 text-left font-bold text-lg hover:text-primary transition-colors focus:outline-none">
+<span>O plano alimentar é difícil de seguir?</span>
+<span class="material-symbols-outlined transition-transform duration-300">expand_more</span>
+</button>
+<div class="max-h-0 overflow-hidden transition-all duration-300 ease-in-out bg-surface-container-low/0 rounded-xl">
+<p class="p-4 text-on-surface-variant">De forma alguma. Nosso foco é a sustentabilidade. O plano é adaptado à sua rotina, preferências e nível de habilidade na cozinha, garantindo adesão total.</p>
+</div>
+</div>
+<div class="reveal accordion-item border-b border-outline-variant pb-4">
+<button class="w-full flex justify-between items-center py-4 text-left font-bold text-lg hover:text-primary transition-colors focus:outline-none">
+<span>Vocês aceitam convênios?</span>
+<span class="material-symbols-outlined transition-transform duration-300">expand_more</span>
+</button>
+<div class="max-h-0 overflow-hidden transition-all duration-300 ease-in-out bg-surface-container-low/0 rounded-xl">
+<p class="p-4 text-on-surface-variant">Trabalhamos exclusivamente com atendimento particular para garantir a qualidade e o tempo necessário que você merece. Emitimos recibo para reembolso do convênio.</p>
+</div>
+</div>
+<div class="reveal accordion-item border-b border-outline-variant pb-4">
+<button class="w-full flex justify-between items-center py-4 text-left font-bold text-lg hover:text-primary transition-colors focus:outline-none">
+<span>Preciso comprar muitos suplementos?</span>
+<span class="material-symbols-outlined transition-transform duration-300">expand_more</span>
+</button>
+<div class="max-h-0 overflow-hidden transition-all duration-300 ease-in-out bg-surface-container-low/0 rounded-xl">
+<p class="p-4 text-on-surface-variant">Não. A suplementação é estratégica e complementar. Primeiro ajustamos a base alimentar; suplementos entram apenas quando necessário para otimizar resultados.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- CTA Final -->
+<section class="py-section-gap-mobile md:py-section-gap-desktop bg-primary text-on-primary overflow-hidden relative">
+<div class="px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto relative z-10 text-center">
+<div class="reveal">
+<h3 class="font-headline-lg text-headline-lg-mobile md:text-headline-lg mb-6">Pronta para sua melhor versão?</h3>
+<p class="text-white/80 text-body-lg mb-12 max-w-xl mx-auto">Não deixe sua saúde para amanhã. Agende sua consultoria agora e inicie sua jornada de transformação.</p>
+<a class="inline-flex h-16 items-center px-12 bg-white text-primary rounded-full font-label-caps uppercase tracking-widest hover:scale-105 active:scale-95 transition-all shadow-xl" href="https://wa.me/5500000000000">Agendar via WhatsApp</a>
+</div>
+</div>
+<div class="absolute top-0 right-0 w-64 h-64 bg-white/10 rounded-full blur-3xl -translate-y-1/2 translate-x-1/2"></div>
+<div class="absolute bottom-0 left-0 w-96 h-96 bg-white/5 rounded-full blur-3xl translate-y-1/2 -translate-x-1/2"></div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full py-12 bg-surface-container-lowest border-t border-outline-variant">
+<div class="flex flex-col md:flex-row justify-between items-center gap-8 px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto">
+<div class="text-center md:text-left">
+<h4 class="font-headline-md text-headline-md text-primary tracking-tight mb-2">Érika Lima</h4>
+<p class="text-secondary text-sm">© 2024 Érika Lima Nutrição de Luxo. Todos os direitos reservados.</p>
+</div>
+<nav class="flex gap-8">
+<a class="text-secondary hover:text-primary transition-transform hover:translate-y-[-2px] text-sm" href="#">Termos de Uso</a>
+<a class="text-secondary hover:text-primary transition-transform hover:translate-y-[-2px] text-sm" href="#">Política de Privacidade</a>
+<a class="text-primary underline transition-transform hover:translate-y-[-2px] text-sm" href="https://wa.me/5500000000000">WhatsApp</a>
+</nav>
+<div class="flex gap-4">
+<a class="w-10 h-10 rounded-full bg-surface-container flex items-center justify-center text-primary hover:bg-primary hover:text-white transition-all" href="#">
+<span class="material-symbols-outlined">camera</span>
+</a>
+<a class="w-10 h-10 rounded-full bg-surface-container flex items-center justify-center text-primary hover:bg-primary hover:text-white transition-all" href="#">
+<span class="material-symbols-outlined">mail</span>
+</a>
+</div>
+</div>
+</footer>
+<!-- WhatsApp Floating Button -->
+<a class="fixed bottom-8 right-8 z-[100] w-16 h-16 bg-[#25D366] text-white rounded-full flex items-center justify-center shadow-2xl hover:scale-110 active:scale-95 transition-all animate-bounce" href="https://wa.me/5500000000000">
+<svg fill="currentColor" height="32" viewbox="0 0 24 24" width="32" xmlns="http://www.w3.org/2000/svg"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"></path></svg>
+</a>
+<script>
+        // Reveal on scroll
+        const revealElements = document.querySelectorAll('.reveal');
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('active');
+                }
+            });
+        }, { threshold: 0.1 });
+
+        revealElements.forEach(el => observer.observe(el));
+
+        // Mobile Menu Logic
+        const menuToggle = document.getElementById('menu-toggle');
+        const menuClose = document.getElementById('menu-close');
+        const mobileDrawer = document.getElementById('mobile-drawer');
+        const drawerOverlay = document.getElementById('drawer-overlay');
+
+        function toggleMenu(isOpen) {
+            mobileDrawer.style.transform = isOpen ? 'translateX(0)' : 'translateX(-100%)';
+            drawerOverlay.classList.toggle('hidden', !isOpen);
+            document.body.style.overflow = isOpen ? 'hidden' : '';
+        }
+
+        menuToggle.addEventListener('click', () => toggleMenu(true));
+        menuClose.addEventListener('click', () => toggleMenu(false));
+        drawerOverlay.addEventListener('click', () => toggleMenu(false));
+
+        // Close drawer on link click
+        mobileDrawer.querySelectorAll('a').forEach(link => {
+            link.addEventListener('click', () => toggleMenu(false));
+        });
+
+        // Accordion Logic
+        const accordions = document.querySelectorAll('.accordion-item');
+        accordions.forEach(item => {
+            const btn = item.querySelector('button');
+            const content = item.querySelector('div');
+            const icon = item.querySelector('.material-symbols-outlined');
+
+            btn.addEventListener('click', () => {
+                const isOpen = content.style.maxHeight !== '0px' && content.style.maxHeight !== '';
+                
+                // Close all others
+                accordions.forEach(otherItem => {
+                    const otherContent = otherItem.querySelector('div');
+                    const otherIcon = otherItem.querySelector('.material-symbols-outlined');
+                    otherContent.style.maxHeight = '0px';
+                    otherContent.style.backgroundColor = 'transparent';
+                    otherIcon.style.transform = 'rotate(0deg)';
+                });
+
+                if (!isOpen) {
+                    content.style.maxHeight = content.scrollHeight + 'px';
+                    content.style.backgroundColor = '#f3f3f4';
+                    icon.style.transform = 'rotate(180deg)';
+                }
+            });
+        });
+
+        // Initialize accordions
+        accordions.forEach(item => {
+            item.querySelector('div').style.maxHeight = '0px';
+        });
+    </script>
+</body></html>
